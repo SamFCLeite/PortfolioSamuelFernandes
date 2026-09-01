@@ -194,6 +194,48 @@ body {
     line-height: 1.8;
 }
 
+/* =========================================================
+   BOTÃO TIME FLASH
+========================================================= */
+
+.botao-jogo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 25px;
+    padding: 13px 24px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #38bdf8,
+            #6366f1
+        );
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 8px 20px rgba(56, 189, 248, 0.15);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.botao-jogo:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 25px rgba(56, 189, 248, 0.25);
+}
 
 /* =========================================================
    HABILIDADES
